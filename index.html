@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHIONISTA - Summer Sale</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">FASHIONISTA</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for products...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="#"><i class="fa-solid fa-user"></i></a>
+            <button class="login-btn">Login</button>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Summer Sale is Here!</h1>
+            <p>Don't miss out on a chance to refresh your wardrobe with the latest trends.</p>
+            <button class="shop-now-btn">Shop Now</button>
+        </div>
+    </section>
+
+    <section class="flash-sale-timer">
+        <p>Flash Sale: Extra *20% OFF!* Ends In</p>
+        <div class="timer">
+            <span class="timer-box">02</span>
+            <span>:</span>
+            <span class="timer-box">15</span>
+            <span>:</span>
+            <span class="timer-box">42</span>
+        </div>
+    </section>
+
+    <main class="main-content-area">
+        <aside class="filters-sidebar">
+            <h2 class="filters-title">Filters</h2>
+
+            <div class="filter-group">
+                <h3>Category</h3>
+                <ul>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Accessories</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Price</h3>
+                <label><input type="radio" name="price" checked> Under ₹4000</label>
+                <label><input type="radio" name="price"> ₹4000 - ₹8000</label>
+                <label><input type="radio" name="price"> ₹8000+</label>
+            </div>
+
+            <div class="filter-group">
+                <h3>Color</h3>
+                <label><input type="radio" name="color"> Black</label>
+                <label><input type="radio" name="color"> White</label>
+                <label><input type="radio" name="color"> Blue</label>
+            </div>
+        </aside>
+
+        <section class="products-section">
+            
+            <div class="category-tabs">
+                <div class="category-tab active">
+                    <div class="tab-img">
+                        <img src="male section.jpg" height="200px" width="200px">
+                    </div>
+                    <span>Men</span>
+                </div>
+                <div class="category-tab">
+                    <div class="tab-img">
+                       <img src="female section.jpg" height="150px" width="170px"> 
+                    </div>
+                    <span>Women</span>
+                </div>
+                <div class="category-tab">
+                    <div class="tab-img">
+                        <img src="accessories section.png" height="170px" width="150px">
+                    </div>
+                    <span>Accessories</span>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="denim jacket.jpg" height="200px" width="230px">
+                    </div>
+                    <p class="product-name">Classic Denim Jacket</p>
+                    <p class="product-price">₹6749</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="white sneakers.png" height="220px" width="230px">
+                    </div>
+                    <p class="product-name">Men's White Sneakers</p>
+                    <p class="product-price">₹4999</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="woman summer tshirt.png" height="200px" width="230px">
+                    </div>
+                    <p class="product-name">Women's Summer T-Shirt</p>
+                    <p class="product-price">₹3999</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="leather bag.png" height="200px" width="230px">
+                    </div>
+                    <p class="product-name">Leather Handbag</p>
+                    <p class="product-price">₹12999</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <h2>Best Sellers</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="denim jacket.jpg" height="200px" width="230px">
+                    </div>
+                    <p class="product-name">Denim Jacket</p>
+                    <p class="product-price">₹5499</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="white sneakers.png" height="220px" width="230px">
+                    </div>
+                    <p class="product-name">White Sneakers</p>
+                    <p class="product-price">₹3599</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="woman summer tshirt.png" height="200px" width="230px">
+                    </div>
+                    <p class="product-name">Summer Dress</p>
+                    <p class="product-price">₹8499</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <h2 class="testimonials-title">What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="customer-info">
+                        <div class="avatar">
+                            <img src="https://static.vecteezy.com/system/resources/previews/028/029/006/large_2x/flight-attendant-3d-profession-avatars-illustrations-free-png.png" height="60px" width="60px">
+                        </div>
+                        <p class="customer-name">Emily R.</p>
+                    </div>
+                    <p class="quote">"Absolutely love the quality and fast shipping. My new favorite store."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="customer-info">
+                        <div class="avatar">
+                            <img src="https://static.vecteezy.com/system/resources/previews/027/245/487/original/male-3d-avatar-free-png.png" height="50px" width="50px">
+                        </div>
+                        <p class="customer-name">James K.</p>
+                    </div>
+                    <p class="quote">"Great selection and amazing deals. The flash sale was a steal!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="customer-info">
+                        <div class="avatar">
+                            <img src="https://static.vecteezy.com/system/resources/previews/028/213/034/non_2x/female-accountant-face-3d-profession-avatars-free-png.png" height="60px" width="60px">
+                        </div>
+                        <p class="customer-name">Sophia L.</p>
+                    </div>
+                    <p class="quote">"Customer service was super helpful. Will definitely shop again."</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="newsletter-signup">
+        <h3>Stay in the Loop!</h3>
+        <p>Sign up for exclusive offers, new arrivals, and more.</p>
+        <div class="signup-form">
+            <input type="email" placeholder="Enter your email address">
+            <button class="subscribe-btn">Subscribe</button>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Order History</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <p>📸 📘 🐦 📌</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fashionista. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
